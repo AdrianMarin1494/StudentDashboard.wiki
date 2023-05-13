@@ -44,7 +44,7 @@ JSON result:
 ***
 ## Teacher info
 
-URL: "api/teachers/<id>"
+URL: "api/teachers/id"
 
 Model Fields:
 * first_name
@@ -94,7 +94,7 @@ JSON result:
 ***
 ## Classroom info
 
-URL: "api/classrooms/<id>"
+URL: "api/classrooms/id"
 
 Model Fields:
 * year
@@ -136,7 +136,7 @@ JSON result:
 ***
 ## Subect info
 
-URL: "api/subjects/<id>"
+URL: "api/subjects/id"
 
 Model Fields:
 * subject_name
@@ -172,7 +172,7 @@ JSON result:
 ***
 ## Student info
 
-URL: "api/students/<id>"
+URL: "api/students/id"
 
 Model Fields:
 * first_name
@@ -245,7 +245,7 @@ JSON result:
 ***
 ## Class-assignment info
 
-URL: "api/class-assignment/<id>"
+URL: "api/class-assignment/id"
 
 Model Fields:
 * class_id
@@ -322,7 +322,7 @@ JSON result:
 ***
 ## Timetable info
 
-URL: "api/timetable/<id>"
+URL: "api/timetable/id"
 
 Model Fields:
 * class_id
@@ -376,7 +376,7 @@ JSON result:
 ***
 ## Grades info
 
-URL: "api/grades/<id>"
+URL: "api/grades/id"
 
 Model Fields:
 * class_id
